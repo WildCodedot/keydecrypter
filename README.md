@@ -1,16 +1,7 @@
-# KEY DECRYPTER — Version 1.0
+# KEY DECRYPTER 
 
 A local educational cryptography web app.
 
-## Run on Ubuntu / Linux
-```bash
-cd key_decrypter
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python app.py
-```
-Open http://127.0.0.1:5000 in your browser.
 
 ## Features
 - Binary (8-bit), hexadecimal and Base64 decoding
